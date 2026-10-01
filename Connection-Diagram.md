@@ -24,7 +24,4 @@ stateDiagram-v2
     
     Teensy --> Lidar
 
-    Eval_Guess --> End_Game : Matching_Input
-    End_Game --> CLEANUP : client disconnect
-    CLEANUP --> Wait_For_Conn
 ```
