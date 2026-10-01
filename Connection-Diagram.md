@@ -2,9 +2,9 @@
 stateDiagram-v2
     [*] --> Controller
 
-    Controller --> wifi
+    Controller --> pi_network_(wifi)
 
-    wifi --> pi4B
+    pi_network_(wifi) --> pi4B
 
     pi4B --> Teensy
     pi4B --> Giga
